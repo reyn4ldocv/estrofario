@@ -1,0 +1,10 @@
+---
+layout:     poema
+title:      " Diciembre 23, 2025 "
+date:       2025-12-23 00:00:00 +0000
+category:   Diciembre-2025
+---
+    Su alegría crece blanca, estela clara al anochecer.
+    Su tristeza treme suave, su sonrisa mengua mi ser, 
+    Hay sentimientos en la luna que no dan para entender...
+    mil sensaciones en la luna clara arrepiando mi piel...

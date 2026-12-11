@@ -1,0 +1,11 @@
+---
+layout:     poema
+title:      "Octubre 17, 2025"
+date:       2025-10-17 00:00:00 +0000
+category:   Octubre-2025
+---
+    Uno — el tic-tac de la vida comienza. 
+    Dos — la furia de dios hace presencia. 
+    Tres — es un cuento de muchos traspiés...
+    sé que estás ahí — por favor — aléjate de mí. 
+

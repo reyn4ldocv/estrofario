@@ -1,0 +1,11 @@
+---
+layout:     poema
+title:      " Diciembre 24, 2025 "
+date:       2025-12-24 00:00:00 +0000
+category:   Diciembre-2025
+---
+    Mañana habrá en el cielo fuegos artificiales,
+    serán como flores, coloridas florecerán.
+    Y muchos se sorprenderán, muchos dirán: «¡Qué bello!».
+    Y yo miraré mi cielo raso con un solo anhelo:
+    «¡Que sea todo silencio para llegar con Morfeo...!».

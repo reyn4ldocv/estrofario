@@ -1,0 +1,9 @@
+---
+layout:     poema
+title:      " Diciembre 10, 2025 "
+date:       2025-12-10 00:00:00 +0000
+category:   Diciembre-2025
+---
+    Yo solo me quería despedir...
+    y no hay nada que se pueda hacer, 
+    que no puedo volver al ayer...

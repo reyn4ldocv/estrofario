@@ -1,0 +1,12 @@
+---
+layout:     poema
+title:      " Diciembre 29, 2025 "
+date:       2025-12-29 00:00:00 +0000
+category:   Diciembre-2025
+---
+    Sigo luchando contra el sueño a tinta y a papel...
+    y sigo perdiendo... Mis rimas son de amateur,
+    como rosas y claveles marchitos, sin gracia;
+    son estrofas sin agua al llegar el claro mañana...
+    Y sigo luchando contra el sueño... y estoy perdiendo:
+    mis rimas son garúas sin nubes en el cielo...

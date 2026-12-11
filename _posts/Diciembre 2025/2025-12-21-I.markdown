@@ -1,0 +1,11 @@
+---
+layout:     poema
+title:      " Diciembre 21, 2025 "
+date:       2025-12-21 00:00:00 +0000
+category:   Diciembre-2025
+---
+    Reinaba la calma bajo aquel cielo gris...
+    y raudo vino el chubasco —
+    e hizo su voluntad,
+    deshizo mi dignidad...
+    y me dejó su humedad.

@@ -1,0 +1,10 @@
+---
+layout:     poema
+title:      " Enero 13, 2026 "
+date:       2026-01-13 00:00:00 +0000
+category:   Enero-2026
+---
+    Y lo dije con mil gritos en la garganta
+    que lo quería y haría mil cosas por él.
+    Que él sería mi Mahoma; yo, la montaña;
+    mas el del espejo no me quiso creer.
